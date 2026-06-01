@@ -1,0 +1,16 @@
+{
+  "total_cars": 29,
+  "color_counts": {
+    "black": 13,
+    "gray": 8,
+    "silver": 5,
+    "brown": 3
+  },
+  "color_percentages": {
+    "black": 44.827586206896555,
+    "gray": 27.586206896551722,
+    "silver": 17.24137931034483,
+    "brown": 10.344827586206897
+  },
+  "most_common_color": "black"
+}

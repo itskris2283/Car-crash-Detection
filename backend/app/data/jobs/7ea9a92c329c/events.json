@@ -1,0 +1,483 @@
+[
+  {
+    "event_id": "55a39513-80bd-442f-9fb0-06434e967931",
+    "job_id": "7ea9a92c329c",
+    "timestamp": 8.166666666666666,
+    "impact_frame": 54,
+    "involved_tracks": [
+      0,
+      7
+    ],
+    "iou": 0.264843994772308,
+    "reason": "sudden_decel+iou_spike (accel_a: -1125.34, accel_b: 631.11)",
+    "confidence": 0.5118751958178465,
+    "car_colors": {
+      "0": {
+        "color": "black",
+        "rgb": [
+          46,
+          58,
+          62
+        ],
+        "confidence": 0.7813732840433208,
+        "bbox_area": 67798
+      },
+      "7": {
+        "color": "black",
+        "rgb": [
+          44,
+          55,
+          62
+        ],
+        "confidence": 0.7875450868259922,
+        "bbox_area": 84710
+      }
+    },
+    "snapshot_path": "data/jobs/7ea9a92c329c\\accident_55a39513-80bd-442f-9fb0-06434e967931_snapshot.jpg",
+    "gif_path": "data/jobs/7ea9a92c329c\\accident_55a39513-80bd-442f-9fb0-06434e967931_animation.gif"
+  },
+  {
+    "event_id": "9e5060cd-6de3-4687-b1f2-885bd64cbe09",
+    "job_id": "7ea9a92c329c",
+    "timestamp": 10.833333333333334,
+    "impact_frame": 65,
+    "involved_tracks": [
+      7,
+      15
+    ],
+    "iou": 0.4219947502246831,
+    "reason": "sudden_decel+iou_spike (accel_a: -308.49, accel_b: 940.53)",
+    "confidence": 0.6375958001797465,
+    "car_colors": {
+      "7": {
+        "color": "black",
+        "rgb": [
+          33,
+          53,
+          67
+        ],
+        "confidence": 0.7926493408564409,
+        "bbox_area": 88230
+      },
+      "15": {
+        "color": "brown",
+        "rgb": [
+          50,
+          62,
+          72
+        ],
+        "confidence": 0.7649331786303142,
+        "bbox_area": 209080
+      }
+    },
+    "snapshot_path": "data/jobs/7ea9a92c329c\\accident_9e5060cd-6de3-4687-b1f2-885bd64cbe09_snapshot.jpg",
+    "gif_path": "data/jobs/7ea9a92c329c\\accident_9e5060cd-6de3-4687-b1f2-885bd64cbe09_animation.gif"
+  },
+  {
+    "event_id": "cebf8235-a32b-4fd8-b8c2-f44648e7027c",
+    "job_id": "7ea9a92c329c",
+    "timestamp": 10.833333333333334,
+    "impact_frame": 66,
+    "involved_tracks": [
+      7,
+      15
+    ],
+    "iou": 0.5327304316230278,
+    "reason": "sudden_decel+iou_spike (accel_a: -308.49, accel_b: -1564.23)",
+    "confidence": 1.0,
+    "car_colors": {
+      "7": {
+        "color": "black",
+        "rgb": [
+          33,
+          53,
+          67
+        ],
+        "confidence": 0.7926493408564409,
+        "bbox_area": 88230
+      },
+      "15": {
+        "color": "black",
+        "rgb": [
+          45,
+          62,
+          72
+        ],
+        "confidence": 0.761964252078298,
+        "bbox_area": 165620
+      }
+    },
+    "snapshot_path": "data/jobs/7ea9a92c329c\\accident_cebf8235-a32b-4fd8-b8c2-f44648e7027c_snapshot.jpg",
+    "gif_path": "data/jobs/7ea9a92c329c\\accident_cebf8235-a32b-4fd8-b8c2-f44648e7027c_animation.gif"
+  },
+  {
+    "event_id": "9ee1e7a0-eb46-4b17-bc1b-c74fa3c28402",
+    "job_id": "7ea9a92c329c",
+    "timestamp": 11.0,
+    "impact_frame": 66,
+    "involved_tracks": [
+      15,
+      17
+    ],
+    "iou": 0.38533481315544643,
+    "reason": "sudden_decel+iou_spike (accel_a: -1564.23, accel_b: -114.00)",
+    "confidence": 0.9082678505243571,
+    "car_colors": {
+      "15": {
+        "color": "black",
+        "rgb": [
+          45,
+          62,
+          72
+        ],
+        "confidence": 0.761964252078298,
+        "bbox_area": 165620
+      },
+      "17": {
+        "color": "black",
+        "rgb": [
+          35,
+          55,
+          69
+        ],
+        "confidence": 0.7850741793834896,
+        "bbox_area": 65217
+      }
+    },
+    "snapshot_path": "data/jobs/7ea9a92c329c\\accident_9ee1e7a0-eb46-4b17-bc1b-c74fa3c28402_snapshot.jpg",
+    "gif_path": "data/jobs/7ea9a92c329c\\accident_9ee1e7a0-eb46-4b17-bc1b-c74fa3c28402_animation.gif"
+  },
+  {
+    "event_id": "9220f27b-e96d-48eb-83a3-c5ab8efb9d3d",
+    "job_id": "7ea9a92c329c",
+    "timestamp": 10.833333333333334,
+    "impact_frame": 67,
+    "involved_tracks": [
+      7,
+      15
+    ],
+    "iou": 0.6663261903000156,
+    "reason": "sudden_decel+iou_spike (accel_a: -308.49, accel_b: -628.13)",
+    "confidence": 1.0,
+    "car_colors": {
+      "7": {
+        "color": "black",
+        "rgb": [
+          33,
+          53,
+          67
+        ],
+        "confidence": 0.7926493408564409,
+        "bbox_area": 88230
+      },
+      "15": {
+        "color": "green",
+        "rgb": [
+          44,
+          66,
+          80
+        ],
+        "confidence": 0.7501233108642852,
+        "bbox_area": 129749
+      }
+    },
+    "snapshot_path": "data/jobs/7ea9a92c329c\\accident_9220f27b-e96d-48eb-83a3-c5ab8efb9d3d_snapshot.jpg",
+    "gif_path": "data/jobs/7ea9a92c329c\\accident_9220f27b-e96d-48eb-83a3-c5ab8efb9d3d_animation.gif"
+  },
+  {
+    "event_id": "6ee89464-5f39-4789-abc6-c75984e8905f",
+    "job_id": "7ea9a92c329c",
+    "timestamp": 11.166666666666666,
+    "impact_frame": 67,
+    "involved_tracks": [
+      15,
+      17
+    ],
+    "iou": 0.47464369765199627,
+    "reason": "sudden_decel+iou_spike (accel_a: -628.13, accel_b: -114.00)",
+    "confidence": 0.979714958121597,
+    "car_colors": {
+      "15": {
+        "color": "green",
+        "rgb": [
+          44,
+          66,
+          80
+        ],
+        "confidence": 0.7501233108642852,
+        "bbox_area": 129749
+      },
+      "17": {
+        "color": "black",
+        "rgb": [
+          35,
+          55,
+          69
+        ],
+        "confidence": 0.7850741793834896,
+        "bbox_area": 65217
+      }
+    },
+    "snapshot_path": "data/jobs/7ea9a92c329c\\accident_6ee89464-5f39-4789-abc6-c75984e8905f_snapshot.jpg",
+    "gif_path": "data/jobs/7ea9a92c329c\\accident_6ee89464-5f39-4789-abc6-c75984e8905f_animation.gif"
+  },
+  {
+    "event_id": "c80d1568-311d-4c7f-b7d0-1e7089e93be9",
+    "job_id": "7ea9a92c329c",
+    "timestamp": 10.833333333333334,
+    "impact_frame": 68,
+    "involved_tracks": [
+      7,
+      15
+    ],
+    "iou": 0.6663261903000156,
+    "reason": "sudden_decel+iou_spike (accel_a: -308.49, accel_b: -628.13)",
+    "confidence": 1.0,
+    "car_colors": {
+      "7": {
+        "color": "black",
+        "rgb": [
+          33,
+          53,
+          67
+        ],
+        "confidence": 0.7926493408564409,
+        "bbox_area": 88230
+      },
+      "15": {
+        "color": "green",
+        "rgb": [
+          44,
+          66,
+          80
+        ],
+        "confidence": 0.7501233108642852,
+        "bbox_area": 129749
+      }
+    },
+    "snapshot_path": "data/jobs/7ea9a92c329c\\accident_c80d1568-311d-4c7f-b7d0-1e7089e93be9_snapshot.jpg",
+    "gif_path": "data/jobs/7ea9a92c329c\\accident_c80d1568-311d-4c7f-b7d0-1e7089e93be9_animation.gif"
+  },
+  {
+    "event_id": "f4b0b927-9a62-4858-9bd4-f0d4cf75c040",
+    "job_id": "7ea9a92c329c",
+    "timestamp": 11.166666666666666,
+    "impact_frame": 68,
+    "involved_tracks": [
+      15,
+      17
+    ],
+    "iou": 0.47464369765199627,
+    "reason": "sudden_decel+iou_spike (accel_a: -628.13, accel_b: -114.00)",
+    "confidence": 0.979714958121597,
+    "car_colors": {
+      "15": {
+        "color": "green",
+        "rgb": [
+          44,
+          66,
+          80
+        ],
+        "confidence": 0.7501233108642852,
+        "bbox_area": 129749
+      },
+      "17": {
+        "color": "black",
+        "rgb": [
+          35,
+          55,
+          69
+        ],
+        "confidence": 0.7850741793834896,
+        "bbox_area": 65217
+      }
+    },
+    "snapshot_path": "data/jobs/7ea9a92c329c\\accident_f4b0b927-9a62-4858-9bd4-f0d4cf75c040_snapshot.jpg",
+    "gif_path": "data/jobs/7ea9a92c329c\\accident_f4b0b927-9a62-4858-9bd4-f0d4cf75c040_animation.gif"
+  },
+  {
+    "event_id": "d70a8170-c95a-4a4d-a162-205e15d79f3b",
+    "job_id": "7ea9a92c329c",
+    "timestamp": 10.833333333333334,
+    "impact_frame": 69,
+    "involved_tracks": [
+      7,
+      15
+    ],
+    "iou": 0.6663261903000156,
+    "reason": "sudden_decel+iou_spike (accel_a: -308.49, accel_b: -628.13)",
+    "confidence": 1.0,
+    "car_colors": {
+      "7": {
+        "color": "black",
+        "rgb": [
+          33,
+          53,
+          67
+        ],
+        "confidence": 0.7926493408564409,
+        "bbox_area": 88230
+      },
+      "15": {
+        "color": "green",
+        "rgb": [
+          44,
+          66,
+          80
+        ],
+        "confidence": 0.7501233108642852,
+        "bbox_area": 129749
+      }
+    },
+    "snapshot_path": "data/jobs/7ea9a92c329c\\accident_d70a8170-c95a-4a4d-a162-205e15d79f3b_snapshot.jpg",
+    "gif_path": "data/jobs/7ea9a92c329c\\accident_d70a8170-c95a-4a4d-a162-205e15d79f3b_animation.gif"
+  },
+  {
+    "event_id": "2503b621-5462-4190-9761-03412f24b563",
+    "job_id": "7ea9a92c329c",
+    "timestamp": 11.166666666666666,
+    "impact_frame": 69,
+    "involved_tracks": [
+      15,
+      17
+    ],
+    "iou": 0.47464369765199627,
+    "reason": "sudden_decel+iou_spike (accel_a: -628.13, accel_b: -114.00)",
+    "confidence": 0.979714958121597,
+    "car_colors": {
+      "15": {
+        "color": "green",
+        "rgb": [
+          44,
+          66,
+          80
+        ],
+        "confidence": 0.7501233108642852,
+        "bbox_area": 129749
+      },
+      "17": {
+        "color": "black",
+        "rgb": [
+          35,
+          55,
+          69
+        ],
+        "confidence": 0.7850741793834896,
+        "bbox_area": 65217
+      }
+    },
+    "snapshot_path": "data/jobs/7ea9a92c329c\\accident_2503b621-5462-4190-9761-03412f24b563_snapshot.jpg",
+    "gif_path": "data/jobs/7ea9a92c329c\\accident_2503b621-5462-4190-9761-03412f24b563_animation.gif"
+  },
+  {
+    "event_id": "bf4c534b-def9-4edd-ba6f-363e071473f3",
+    "job_id": "7ea9a92c329c",
+    "timestamp": 10.833333333333334,
+    "impact_frame": 70,
+    "involved_tracks": [
+      7,
+      15
+    ],
+    "iou": 0.6663261903000156,
+    "reason": "sudden_decel+iou_spike (accel_a: -308.49, accel_b: -628.13)",
+    "confidence": 1.0,
+    "car_colors": {
+      "7": {
+        "color": "black",
+        "rgb": [
+          33,
+          53,
+          67
+        ],
+        "confidence": 0.7926493408564409,
+        "bbox_area": 88230
+      },
+      "15": {
+        "color": "green",
+        "rgb": [
+          44,
+          66,
+          80
+        ],
+        "confidence": 0.7501233108642852,
+        "bbox_area": 129749
+      }
+    },
+    "snapshot_path": "data/jobs/7ea9a92c329c\\accident_bf4c534b-def9-4edd-ba6f-363e071473f3_snapshot.jpg",
+    "gif_path": "data/jobs/7ea9a92c329c\\accident_bf4c534b-def9-4edd-ba6f-363e071473f3_animation.gif"
+  },
+  {
+    "event_id": "d501ab72-c428-4bee-8425-9f23cefda397",
+    "job_id": "7ea9a92c329c",
+    "timestamp": 11.166666666666666,
+    "impact_frame": 70,
+    "involved_tracks": [
+      15,
+      17
+    ],
+    "iou": 0.47464369765199627,
+    "reason": "sudden_decel+iou_spike (accel_a: -628.13, accel_b: -114.00)",
+    "confidence": 0.979714958121597,
+    "car_colors": {
+      "15": {
+        "color": "green",
+        "rgb": [
+          44,
+          66,
+          80
+        ],
+        "confidence": 0.7501233108642852,
+        "bbox_area": 129749
+      },
+      "17": {
+        "color": "black",
+        "rgb": [
+          35,
+          55,
+          69
+        ],
+        "confidence": 0.7850741793834896,
+        "bbox_area": 65217
+      }
+    },
+    "snapshot_path": "data/jobs/7ea9a92c329c\\accident_d501ab72-c428-4bee-8425-9f23cefda397_snapshot.jpg",
+    "gif_path": "data/jobs/7ea9a92c329c\\accident_d501ab72-c428-4bee-8425-9f23cefda397_animation.gif"
+  },
+  {
+    "event_id": "d91919d7-40a8-4725-9e06-c73454ad7abd",
+    "job_id": "7ea9a92c329c",
+    "timestamp": 11.166666666666666,
+    "impact_frame": 71,
+    "involved_tracks": [
+      15,
+      17
+    ],
+    "iou": 0.47464369765199627,
+    "reason": "sudden_decel+iou_spike (accel_a: -628.13, accel_b: -114.00)",
+    "confidence": 0.979714958121597,
+    "car_colors": {
+      "15": {
+        "color": "green",
+        "rgb": [
+          44,
+          66,
+          80
+        ],
+        "confidence": 0.7501233108642852,
+        "bbox_area": 129749
+      },
+      "17": {
+        "color": "black",
+        "rgb": [
+          35,
+          55,
+          69
+        ],
+        "confidence": 0.7850741793834896,
+        "bbox_area": 65217
+      }
+    },
+    "snapshot_path": "data/jobs/7ea9a92c329c\\accident_d91919d7-40a8-4725-9e06-c73454ad7abd_snapshot.jpg",
+    "gif_path": "data/jobs/7ea9a92c329c\\accident_d91919d7-40a8-4725-9e06-c73454ad7abd_animation.gif"
+  }
+]

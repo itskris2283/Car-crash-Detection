@@ -1,0 +1,100 @@
+version: '3.8'
+
+services:
+  # MongoDB database
+  mongo:
+    image: mongo:7.0
+    container_name: cctv_mongo
+    restart: unless-stopped
+    ports:
+      - "27017:27017"
+    environment:
+      MONGO_INITDB_ROOT_USERNAME: admin
+      MONGO_INITDB_ROOT_PASSWORD: password123
+      MONGO_INITDB_DATABASE: cctv_detector
+    volumes:
+      - mongo_data:/data/db
+      - ./init-mongo.js:/docker-entrypoint-initdb.d/init-mongo.js:ro
+    networks:
+      - cctv_network
+
+  # FastAPI Backend
+  backend:
+    build: 
+      context: ../backend
+      dockerfile: Dockerfile
+    container_name: cctv_backend
+    restart: unless-stopped
+    ports:
+      - "8000:8000"
+    environment:
+      - MONGO_URI=mongodb://admin:password123@mongo:27017/cctv_detector?authSource=admin
+      - SMTP_HOST=${SMTP_HOST:-smtp.example.com}
+      - SMTP_PORT=${SMTP_PORT:-465}
+      - SMTP_USER=${SMTP_USER:-user@example.com}
+      - SMTP_PASS=${SMTP_PASS:-password}
+      - ALERT_EMAIL_TO=${ALERT_EMAIL_TO:-alerts@example.com}
+      - DEVICE=${DEVICE:-auto}
+      - CONFIDENCE_THRESHOLD=${CONFIDENCE_THRESHOLD:-0.5}
+      - DECELERATION_THRESHOLD=${DECELERATION_THRESHOLD:--5.0}
+      - IOU_THRESHOLD=${IOU_THRESHOLD:-0.25}
+    volumes:
+      - backend_data:/app/data
+      - ./videos:/app/sample_videos:ro  # Mount sample videos if available
+    depends_on:
+      - mongo
+    networks:
+      - cctv_network
+    healthcheck:
+      test: ["CMD", "curl", "-f", "http://localhost:8000/docs"]
+      interval: 30s
+      timeout: 10s
+      retries: 3
+
+  # React Frontend (optional - can be run with Vite directly)
+  frontend:
+    image: node:18-alpine
+    container_name: cctv_frontend
+    restart: unless-stopped
+    ports:
+      - "3000:3000"
+    working_dir: /app
+    command: sh -c "npm install && npm run dev -- --host 0.0.0.0"
+    volumes:
+      - ../frontend/client:/app
+    environment:
+      - VITE_API_BASE_URL=http://localhost:8000
+    depends_on:
+      - backend
+    networks:
+      - cctv_network
+
+  # MongoDB Express (optional web UI for MongoDB)
+  mongo-express:
+    image: mongo-express:1.0.0
+    container_name: cctv_mongo_express
+    restart: unless-stopped
+    ports:
+      - "8081:8081"
+    environment:
+      ME_CONFIG_MONGODB_ADMINUSERNAME: admin
+      ME_CONFIG_MONGODB_ADMINPASSWORD: password123
+      ME_CONFIG_MONGODB_URL: mongodb://admin:password123@mongo:27017/
+      ME_CONFIG_BASICAUTH_USERNAME: admin
+      ME_CONFIG_BASICAUTH_PASSWORD: admin123
+    depends_on:
+      - mongo
+    networks:
+      - cctv_network
+    profiles:
+      - tools
+
+volumes:
+  mongo_data:
+    driver: local
+  backend_data:
+    driver: local
+
+networks:
+  cctv_network:
+    driver: bridge
